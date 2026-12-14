@@ -1,9 +1,5 @@
 # Firewalls and Intrusion Prevention Systems
 
-<p align="center">
-  <img src="Read%20Me.jpeg" alt="Firewalls and Intrusion Prevention Systems project cover" width="550">
-</p>
-
 A collaborative security case study and policy analysis project exploring firewalls and intrusion prevention systems (IPS), developed for CIS 425 — Computer Data Security and Privacy at Imam Abdulrahman Bin Faisal University.
 
 ## Project Files
