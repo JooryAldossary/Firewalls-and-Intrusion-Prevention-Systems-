@@ -10,7 +10,7 @@ A collaborative security case study and policy analysis project exploring firewa
 
 Developed collaboratively as a university project at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Ameera Alrashdi
 - Kholod Alattas
 - Ruaa Alghamdi
