@@ -5,7 +5,6 @@ A collaborative security case study and policy analysis project exploring firewa
 ## Project Files
 
 - [Project report](Firewalls%20and%20Intrusion%20Prevention%20Systems.pdf)
-- [Project overview](Read%20Me.jpeg)
 
 ## Contributors
 
